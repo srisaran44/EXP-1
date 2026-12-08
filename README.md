@@ -1,4 +1,4 @@
-<img width="398" height="308" alt="image" src="https://github.com/user-attachments/assets/cf029b47-e227-420b-b716-64c48cc657d0" />## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
+## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
 | **Name:** |  | **Reg. No.:** |  |
 |---|---|---|---|
